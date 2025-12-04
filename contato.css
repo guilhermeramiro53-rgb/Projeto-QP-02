@@ -1,0 +1,60 @@
+/* Pagina contato */
+body {
+    font-family: Arial, sans-serif;
+    background-color: #F0E4D3;
+    margin: 0;
+    padding: 0;
+}
+
+.support-container {
+    max-width: 500px;
+    margin: 50px auto;
+    background: #fff;
+    padding: 20px;
+    border-radius: 8px;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+}
+
+h2 {
+    text-align: center;
+    color: #DCC5B2;
+}
+
+label {
+    font-weight: bold;
+    margin-top: 10px;
+    display: block;
+    color:#D9A299 ;
+}
+
+input,
+textarea,
+button {
+    width: 100%;
+    padding: 10px;
+    margin-top: 5px;
+    border: 1px solid #D9A299;
+    border-radius: 5px;
+    font-size: 14px;
+}
+
+button {
+    background-color: #D9A299;
+    color: rgb(14, 8, 8);
+    border: none;
+    cursor: pointer;
+}
+
+button:hover {
+    background-color: #d36f60;
+}
+
+.success {
+    color: green;
+    margin-top: 10px;
+}
+
+.error {
+    color: red;
+    margin-top: 10px;
+}
